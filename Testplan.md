@@ -6,12 +6,12 @@ Het doel van dit testplan is het verifiëren dat de inlogfunctie van EchoChat co
 ## 2. Scope
 Dit testplan richt zich op:
 - Inloggen met bestaande gebruikers
+- Registratie van nieuwe gebruikers
 - Validatie van invoervelden
 - Foutafhandeling
 - Beveiligingsaspecten rondom authenticatie
 
 Niet binnen scope:
-- Registratie
 - Wachtwoord reset
 - Autorisatie na inloggen
 
