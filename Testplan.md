@@ -74,5 +74,5 @@ Niet binnen scope:
 
 
 # Test-report inlog functie:
-- Login is compleet geslaagd op alle vakken, inloggen was in orde en er is geen revisie nodig.
+- Login is compleet geslaagd op alle vakken, inloggen was in orde en er is geen revisie nodig. Alle validaties werken in orde en is geen extra werk aan nodig.
 - Bij het testen van registratie bleek dat emails daar nog niet werden geregisteerd, hiervoor is een item aangemaakt en word aan de sprint toegevoegd.
