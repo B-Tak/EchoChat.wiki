@@ -71,3 +71,8 @@ Niet binnen scope:
 - Onjuiste invoer leidt tot duidelijke foutmeldingen
 - Geen beveiligingsproblemen bij login
 - Inlogfunctie werkt consistent en betrouwbaar
+
+
+# Test-report inlog functie:
+- Login is compleet geslaagd op alle vakken, inloggen was in orde en er is geen revisie nodig.
+- Bij het testen van registratie bleek dat emails daar nog niet werden geregisteerd, hiervoor is een item aangemaakt en word aan de sprint toegevoegd.
